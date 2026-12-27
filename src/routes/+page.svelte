@@ -1,30 +1,7 @@
 <script lang="ts">
 	import './layout.css';
-	import bg from '$lib/assets/newuntitled.webp';
 	import Nav from '$lib/Nav.svelte';
-	import {
-		LayoutGridCircles,
-		FolderGit2,
-		BookOpen,
-		Terminal,
-		Mail,
-		Sparkles,
-		Compass,
-		TruckElectric
-	} from '@lucide/svelte';
-
-	const navDeck = [
-		{ name: 'Projects', href: '/projects', icon: FolderGit2 },
-		{ name: 'Blog', href: '/blog', icon: BookOpen },
-		{ name: 'Stack', href: '/stack', icon: Terminal },
-		{ name: 'Explore', href: '/explore', icon: Compass },
-		{ name: 'Showcase', href: '/showcase', icon: Sparkles },
-		{ name: 'Contact', href: '/contact', icon: Mail }
-	];
-	let deckOpen = $state(false);
-	function handleclick() {
-		deckOpen = !deckOpen;
-	}
+	import bg from '$lib/assets/newuntitled.webp';
 </script>
 
 <main

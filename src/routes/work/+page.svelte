@@ -3,6 +3,9 @@
 	import bg from '$lib/assets/newuntitled.webp';
 </script>
 
-<main style="background-image: url('{bg}');">
+<main
+	class="flex min-h-screen flex-col bg-white bg-cover bg-center selection:bg-[#fed7aa]"
+	style="background-image: url('{bg}');"
+>
 	<Nav />
 </main>
