@@ -66,4 +66,4 @@
 	</div>
 </section>
 
-<hr class="border-b border-slate-200 shadow-[2px_0px_5px_rgba(0,0,0,0.08)]" />
+<hr class="border-0 border-t border-slate-400 shadow-[2px_2px_5px_rgba(0,0,0,0.08)]" />

@@ -8,10 +8,10 @@
 	style="background-image: url('{bg}');"
 >
 	<Nav />
-	<div class="flex items-center justify-center py-15">
-		<h2 class="text-4xl font-bold">My Work</h2>
-	</div>
-	<div>
-		<h3 class="px-15">Projects</h3>
+	<div
+		class="mx-15 my-5 rounded-2xl border border-slate-400 px-10 py-5 shadow-[2px_2px_6px_rgba(0,0,0,0.08)]"
+		style="background-image: url('{bg}');"
+	>
+		<h2 class="text-[32px] font-extrabold tracking-wide text-blue-950">PROJECTS</h2>
 	</div>
 </main>
