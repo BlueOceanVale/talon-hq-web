@@ -1,5 +1,6 @@
 <script lang="ts">
 	import bg from '$lib/assets/newuntitled.webp';
+	import { base } from '$app/paths';
 	import {
 		LayoutGridCircles,
 		FolderGit2,
@@ -12,12 +13,12 @@
 	} from '@lucide/svelte';
 
 	const navDeck = [
-		{ name: 'Projects', href: '/projects', icon: FolderGit2 },
-		{ name: 'Blog', href: '/blog', icon: BookOpen },
-		{ name: 'Stack', href: '/stack', icon: Terminal },
-		{ name: 'Explore', href: '/explore', icon: Compass },
-		{ name: 'Showcase', href: '/showcase', icon: Sparkles },
-		{ name: 'Contact', href: '/contact', icon: Mail }
+		{ name: 'Projects', href: `${base}/projects`, icon: FolderGit2 },
+		{ name: 'Blog', href: `${base}/blog`, icon: BookOpen },
+		{ name: 'Stack', href: `${base}/stack`, icon: Terminal },
+		{ name: 'Explore', href: `${base}/explore`, icon: Compass },
+		{ name: 'Showcase', href: `${base}/showcase`, icon: Sparkles },
+		{ name: 'Contact', href: `${base}/contact`, icon: Mail }
 	];
 	let deckOpen = $state(false);
 	function handleclick() {
@@ -27,12 +28,12 @@
 
 <!--Nav-->
 <section class="relative z-50 mb-2 flex w-full flex-row items-center justify-between">
-	<a href="/" class="mt-2 ml-8 text-lg">Ocean</a>
+	<a href="{base}/" class="mt-2 ml-8 text-lg">Ocean</a>
 
 	<div class="mt-2 mr-4 flex gap-4 text-lg">
-		<a href="/">Home</a>
-		<a href="/about">About</a>
-		<a href="/work">Work</a>
+		<a href="{base}/">Home</a>
+		<a href="{base}/about">About</a>
+		<a href="{base}/work">Work</a>
 		<div class="relative flex items-center">
 			<button
 				type="button"
