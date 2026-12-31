@@ -6,7 +6,7 @@
 	const ProjectItems = [
 		{ name: 'Stratum', description: '', href: '' },
 		{ name: 'Barrel', description: '', href: '' },
-		{ name: '', description: '', href: '' }
+		{ name: 'Moss&Crumb', description: '', href: '' }
 	];
 </script>
 
