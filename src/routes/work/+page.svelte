@@ -41,20 +41,34 @@
 
 	<div class="mx-15 my-5 flex flex-col gap-5">
 		{#each ProjectItems as project}
-			<div
-				class="flex h-40 w-full flex-col gap-4 rounded-2xl border border-slate-400 bg-cover px-5 py-2"
-				style="background-image: url('{hbg}');"
-			>
-				<p class="font-semibold">{project.name}</p>
-				<p>{project.description}</p>
+			<div class="group flex flex-row gap-4">
+				<div
+					class="w-1.5 shrink-0 rounded-full bg-slate-300 transition-colors duration-200 group-hover:bg-cyan-600"
+				></div>
 
-				<div class="mt-3 flex flex-row gap-5">
-					<a href={project.href} class="rounded-2xl bg-white px-5 py-2 hover:scale-105"> Github </a>
-					{#if project.livelink}
-						<a href={project.livelink} class="rounded-2xl bg-cyan-600 px-5 py-2 hover:scale-105">
-							Live Demo
+				<div
+					class="flex min-h-40 w-full flex-col gap-4 rounded-2xl border border-transparent bg-cover px-5 py-4 transition-all hover:shadow-sm"
+					style="background-image: url('{hbg}');"
+				>
+					<p class="font-semibold text-blue-950">{project.name}</p>
+					<p class="text-slate-700">{project.description}</p>
+
+					<div class="mt-auto flex flex-row gap-5">
+						{#if project.livelink}
+							<a
+								href={project.livelink}
+								class="rounded-2xl bg-white px-5 py-2 transition-transform hover:scale-105"
+							>
+								Live Demo
+							</a>
+						{/if}
+						<a
+							href={project.href}
+							class="rounded-2xl bg-cyan-600 px-5 py-2 text-white transition-transform hover:scale-105"
+						>
+							Github
 						</a>
-					{/if}
+					</div>
 				</div>
 			</div>
 		{/each}
