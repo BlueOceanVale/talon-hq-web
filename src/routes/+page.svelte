@@ -6,8 +6,7 @@
 </script>
 
 <main
-	class="flex min-h-screen flex-col bg-white bg-cover bg-center transition-all selection:bg-[#fed7aa]"
-	style="background-image: url('{bg}');"
+	class="flex min-h-screen flex-col bg-blue-50 bg-cover bg-center transition-all selection:bg-[#fed7aa]"
 >
 	<Nav />
 	<!--Hero-->

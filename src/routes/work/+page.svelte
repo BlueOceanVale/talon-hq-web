@@ -27,48 +27,35 @@
 	];
 </script>
 
-<main
-	class="flex min-h-screen flex-col bg-white bg-cover bg-center selection:bg-[#fed7aa]"
-	style="background-image: url('{bg}');"
->
+<main class="flex min-h-screen flex-col bg-blue-50 bg-cover bg-center selection:bg-[#fed7aa]">
 	<Nav />
-	<div
-		class="mx-15 my-5 rounded-2xl border border-slate-400 px-10 py-5 shadow-[2px_2px_6px_rgba(0,0,0,0.08)]"
-		style="background-image: url('{bg}');"
-	>
+	<div class="mx-15 my-5 rounded-2xl bg-cover px-5 py-5">
 		<h2 class="text-[32px] font-extrabold tracking-wide text-blue-950">PROJECTS</h2>
 	</div>
 
 	<div class="mx-15 my-5 flex flex-col gap-5">
 		{#each ProjectItems as project}
-			<div class="group flex flex-row gap-4">
-				<div
-					class="w-1.5 shrink-0 rounded-full bg-slate-300 transition-colors duration-200 group-hover:bg-cyan-600"
-				></div>
+			<div
+				class="flex min-h-40 w-full flex-col gap-4 rounded-2xl border border-transparent bg-white bg-cover px-5 py-4 shadow-sm transition-all"
+			>
+				<p class="font-semibold text-blue-950">{project.name}</p>
+				<p class="text-slate-700">{project.description}</p>
 
-				<div
-					class="flex min-h-40 w-full flex-col gap-4 rounded-2xl border border-transparent bg-cover px-5 py-4 transition-all hover:shadow-sm"
-					style="background-image: url('{hbg}');"
-				>
-					<p class="font-semibold text-blue-950">{project.name}</p>
-					<p class="text-slate-700">{project.description}</p>
-
-					<div class="mt-auto flex flex-row gap-5">
-						{#if project.livelink}
-							<a
-								href={project.livelink}
-								class="rounded-2xl bg-white px-5 py-2 transition-transform hover:scale-105"
-							>
-								Live Demo
-							</a>
-						{/if}
+				<div class="mt-auto flex flex-row gap-5">
+					{#if project.livelink}
 						<a
-							href={project.href}
-							class="rounded-2xl bg-cyan-600 px-5 py-2 text-white transition-transform hover:scale-105"
+							href={project.livelink}
+							class="rounded-2xl border border-slate-300 bg-white px-5 py-2 shadow-[2px_2px_4px_rgba(0,0,0,0.08)] transition-transform duration-300 ease-in-out hover:scale-105"
 						>
-							Github
+							Live Demo
 						</a>
-					</div>
+					{/if}
+					<a
+						href={project.href}
+						class="rounded-2xl bg-cyan-600 px-5 py-2 text-white transition-transform hover:scale-105"
+					>
+						Github
+					</a>
 				</div>
 			</div>
 		{/each}

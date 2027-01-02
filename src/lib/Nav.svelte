@@ -1,5 +1,5 @@
 <script lang="ts">
-	import bg from '$lib/assets/newuntitled.webp';
+	import hbg from '$lib/assets/newuntitled_half_opacity.webp';
 	import { base } from '$app/paths';
 	import {
 		LayoutGridCircles,
@@ -27,7 +27,10 @@
 </script>
 
 <!--Nav-->
-<section class="relative z-50 mb-2 flex w-full flex-row items-center justify-between">
+<section
+	class="relative z-50 flex w-full flex-row items-center justify-between bg-cover pb-2"
+	style="background-image: url('{hbg}');"
+>
 	<a href="{base}/" class="mt-2 ml-8 text-lg">Ocean</a>
 
 	<div class="mt-2 mr-4 flex gap-4 text-lg">
